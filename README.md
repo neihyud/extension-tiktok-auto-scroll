@@ -1,0 +1,1 @@
+# extension-tiktok-auto-scroll
